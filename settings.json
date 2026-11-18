@@ -1,4 +1,6 @@
 {
+  "model": "opus",
+  "remoteControlAtStartup": false,
   "attribution": {
     "commit": "",
     "pr": ""
